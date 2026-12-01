@@ -2,23 +2,19 @@
 # Format : P | date | texte | détail (priorité, 3 par jour au plus) · L | date | texte | détail (petite liste) · OFFRE | début | fin | titre · VIDER | date
 # Détail : \n = ligne ; « - étape :: précision » = étape à cocher ; « # titre » = partie repliée ; [[ … ]] = texte à copier.
 # VIDER | date | repère : une seule fois, retire les lignes du Hub (et de départ) pas faites prévues jusqu'à cette date, reports compris, et les offres qui commencent avant. Le plan ré-annonce ce qu'il garde. Les lignes de Bilal ne bougent pas.
-# 28/11 : journée remise au propre. Hier fait : Black Friday jour 1 + Cocon (une seule fois sur chaque réseau). Prestige programmé à 18 h (Instagram + Facebook). Cercle décalé au mardi 1er décembre.
-# 28/11 : les lignes d'hier reportées sur aujourd'hui sont retirées (VIDER v6) puis replacées ci-dessous.
+# 01/12 : point du mardi fait avec Bilal. Black Friday 4-5 commandes. Dernier jour de commande pour Noël : samedi 19 décembre. Décembre = on vend les coffrets.
+# 01/12 : VIDER v7 retire les lignes de novembre pas faites (étiquettes, OVH, SMS, statut BF) ; ce qui reste est replacé ci-dessous.
 VIDER | 2026-11-30 | v2
 VIDER | 2026-11-27 | v3
 VIDER | 2026-11-27 | v5
 VIDER | 2026-11-28 | v6
-OFFRE | 2026-11-20 | 2026-12-24 | Coffrets des fêtes
-OFFRE | 2026-11-27 | 2026-11-30 | Black Friday · Gold I à IV : 2 pour 99 €
-P | 2026-11-28 | Story Instagram : Black Friday jour 2 | Déjà fait sur Snap. Même image sur Instagram.\n- L'image :: 01_A-PUBLIER › 2026-11-28_black-friday-jour-2 › BF_story_gants.jpg (ou celle de ton Snap)\n- Sticker lien :: [[https://dorblanc.re]]\n- Texte du sticker :: [[Choisir mes 2 Gold]]
-P | 2026-11-28 | 18 h 30 · Stories du coffret Le Prestige | À 18 h, le carrousel part tout seul (Instagram + Facebook) : tu ne touches à rien.\n- À 18 h 30, les 7 stories dans l'ordre :: iCloud › 2026-11-28 Samedi › coffret-prestige_story-01 à 07\n- Sticker lien sur la dernière :: [[https://dorblanc.re/coffrets]]
-P | 2026-11-28 | Étiquettes des coffrets : Bureau Vallée | Si déjà récupérées : coche.\n- Les récupérer\n- En coller une sur un coffret\n- Une photo du coffret étiqueté :: Pour une story.
-L | 2026-11-28 | OVH : mettre à jour ta carte bancaire (5 min) | Espace client OVH › ton nom › Moyens de paiement.\nLe site et contact@ en dépendent.
-L | 2026-11-28 | Ce soir : test SMS + commit | - Après 22 h : demande-toi un code sur dorblanc.re :: Il arrive tout de suite = réglé. Il arrive à 8 h = dis-le au Hub.\n- Sur le PC : commit-auto.bat :: Double-clic à la racine de GLOW UP DB.
-P | 2026-11-29 | Stories : le coffret L'Essentiel | Rattrapage : le carrousel est parti jeudi, pas les stories.\n- Les 4 stories, dans l'ordre :: iCloud › 2026-11-26 Jeudi › coffret-essentiel_story-01 à 04\n- Sticker lien sur la dernière :: [[https://dorblanc.re/coffrets]]
-P | 2026-11-29 | Vidéo du site : choisir la musique et publier | La v5 est prête, en 3 musiques.\n- La regarder :: PC › GLOW UP DB › 03_CREATIONS › 2026-11 › 27_site-lancement-motion › v5\n- Dire au Monteur la musique choisie :: Cinématique, deep house ou électro.\n- Reel Instagram + Facebook\n- Statut WhatsApp\n- Story :: Sticker lien dorblanc.re
-P | 2026-11-29 | 20 min avec le Hub : décembre | Déplacé au mardi 1er décembre. Rien à faire dimanche : coche.
-P | 2026-11-30 | Statut + story : dernier jour du Black Friday | [[Dernier jour ⏳\n*Black Friday* : 2 Gold pour 99 €\nJusqu'à ce soir minuit\n👉 https://dorblanc.re]]
-L | 2026-11-30 | Étiquettes des coffrets : répondre à l'imprimeur | Avancé au vendredi 27 (urgent). Si c'est fait : coche.
-P | 2026-12-01 | 20 min avec le Hub : bilan + décembre | Dis « plan de la semaine » au Hub.\n- Le bilan du Black Friday\n- Les coffrets :: La vidéo où on te voit\n- La date limite des commandes de Noël\n- Ta semaine :: 3 choses par jour au plus
-L | 2026-12-01 | 18 h · Carrousel du Cercle | Décalé de samedi. Il part tout seul (Instagram + Facebook) une fois programmé par le Hub.\nÀ régler avant : les points de la slide 7 (appli 30 ou 50 ?).
+VIDER | 2026-11-30 | v7
+OFFRE | 2026-11-20 | 2026-12-19 | Coffrets des fêtes · commande avant le 19/12
+P | 2026-12-01 | Étiquettes des coffrets : Multipub | Les boîtes noires sont le vrai problème : le transparent ne se voit pas dessus.\n- Demander du transparent avec une couche de blanc sous le doré :: Le doré ressort sur la boîte noire.\n- Sinon : vinyle doré découpé :: Comme chez Bureau Vallée.\n- Prix + délai pour 25 boîtes\n- Un test sur une boîte noire avant de lancer
+P | 2026-12-01 | Envoyer les 4 messages du Hub aux agents | Site (héros coffrets), Graphiste (visuels), Monteur (Reel coffrets), Caisse (SMS).\n- Site\n- Graphiste\n- Monteur\n- Caisse
+P | 2026-12-01 | 20 min avec le Hub : bilan + décembre | Fait ce matin : coche.
+L | 2026-12-01 | 18 h · Carrousel du Cercle | Programmé par le Hub (Instagram + Facebook). Rien à faire.
+P | 2026-12-02 | Statut + story : commande avant le 19 décembre | [[Tes cadeaux de Noël, je m'en occupe 🎁\n*Coffrets des fêtes* dès 89 €\nLivraison offerte partout sur l'île\nCommande avant le *samedi 19 décembre*\n👉 https://dorblanc.re/coffrets]]\n- Statut WhatsApp\n- Story Instagram :: Sticker lien https://dorblanc.re/coffrets\n- Snap
+P | 2026-12-03 | Reel coffrets : valider le montage du Monteur | Fait à partir de ta vidéo du 30/11 (comment composer son coffret).\n- La première seconde dit le prix ou pose une question :: Aujourd'hui les gens partent au bout de 2-3 s.\n- Valider\n- Le Hub le programme
+P | 2026-12-05 | Carrousel « Compose ton coffret » : valider | Fait par le Graphiste. Le Hub le programme sur Instagram + Facebook ensemble.
+L | 2026-12-05 | Points de vente : choisir les dates et les lieux | Pour les annoncer la semaine du 7.
