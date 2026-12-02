@@ -3,6 +3,7 @@
 # Détail : \n = ligne ; « - étape :: précision » = étape à cocher ; « # titre » = partie repliée ; [[ … ]] = texte à copier.
 # VIDER | date | repère : une seule fois, retire les lignes du Hub (et de départ) pas faites prévues jusqu'à cette date, reports compris, et les offres qui commencent avant. Le plan ré-annonce ce qu'il garde. Les lignes de Bilal ne bougent pas.
 # 02/12 : point avec Bilal. Disque encore trop plein (l'espace de travail de Claude sur le PC a besoin de 17 Go libres). Réclamation Instagram planifiée le 03/12. Annonce « quasi complet » + points de vente.
+# 02/12 (16 h 50) : ajout des mouillettes chez Bureau Vallée le 03/12. Mail envoyé à Multipub (devis autocollants logo doré, test 15 coffrets).
 # 02/12 : VIDER v8 retire les lignes du 01/12 reportées sur aujourd'hui ; elles sont replacées ci-dessous.
 VIDER | 2026-11-30 | v2
 VIDER | 2026-11-27 | v3
@@ -16,6 +17,7 @@ P | 2026-12-02 | Étiquettes des coffrets : Multipub | Le vrai problème, ce son
 P | 2026-12-02 | Statut + story : commande avant le 19 décembre | [[Tes cadeaux de Noël, je m'en occupe 🎁\n*Coffrets des fêtes* dès 89 €\nLivraison offerte partout sur l'île\nCommande avant le *samedi 19 décembre*\n👉 https://dorblanc.re/coffrets]]\n- Statut WhatsApp\n- Story Instagram\n- Snap
 L | 2026-12-02 | Envoyer les 4 messages du Hub | Dans la conversation du Hub du 02/12 : Graphiste, Site, Caisse, SEO.\n- Graphiste\n- Site\n- Caisse\n- SEO
 P | 2026-12-03 | Réclamation Instagram : les liens (15 min, au calme) | - Le bon e-mail :: Instagram › Paramètres › Espace Comptes › Informations personnelles\n- Le code :: Spams de cette adresse, sinon « Essayer une autre méthode » › SMS\n- Statut du compte › la ligne des liens › capture au Hub\n- Faire appel :: Colle le texte ci-dessous\n[[Bonjour, je suis revendeur officiel de parfums à La Réunion (compte professionnel @dorblanc.re). L'ajout de liens a été bloqué sur mon compte. Le seul lien que je partage est mon propre site, https://dorblanc.re, ma boutique en ligne : pas de redirection, pas de contenu trompeur, pas de jeu d'argent. Je respecte les règles de la communauté et je pense qu'il s'agit d'une erreur. Merci de réexaminer la décision et de rétablir les liens sur mon compte.]]
+P | 2026-12-03 | Bureau Vallée : mouillettes en papier Canson | Tu es à sec : à faire en premier.\n- Feuilles Canson découpées en mouillettes sur place\n- Prends large :: Pour les points de vente et les tournées de Noël
 P | 2026-12-03 | Reel coffrets : valider le montage du Monteur | Si le Monteur l'a fini. Sinon : coche, on le décale.
 P | 2026-12-05 | Carrousel « Compose ton coffret » : valider | Fait par le Graphiste. Le Hub le programme sur Instagram + Facebook ensemble.
 P | 2026-12-05 | Points de vente : dates et lieux | Pour annoncer « livraisons quasi complètes avant Noël, je viens à ta rencontre ». Donne-les au Hub : il prépare le visuel et les textes.
